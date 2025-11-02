@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+        }
+        .yijihezi{
+            width: 700px;
+            height: 400px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .yijiliebiao>li{
+            width: 90px;
+            height: 40px;
+            display: flex;
+            background-color: #8ac4ee;
+            justify-content: center;
+            align-items: center;
+            margin: 20px 0px;
+            border-radius: 5px;
+        }
+        .erjihezi{
+            position: absolute;
+            background-color: #a3f6e4;
+            margin-left: 155px;
+            border-radius: 5px;
+            display: none;
+        }
+        .sanjihezi{
+            position: absolute;
+            margin-left: 155px;
+            border-radius: 5px;
+            background-color: #a3f6e4;
+            display: none;
+        }
+        .sijihezi{
+            position: absolute;
+            margin-left: 155px;
+            border-radius: 5px;
+            background-color: #a3f6e4;
+            display: none;
+        }
+        .erjiliebiao,.sanjiliebiao,.sijiliebiao{
+            padding: 0;
+        }
+        .erjiliebiao>li{
+            display: flex;
+            margin: 10px;
+            justify-content: center;
+            list-style: none;
+        }
+        .sanjiliebiao>li{
+            display: flex;
+            margin: 10px;
+            justify-content: center;
+            list-style: none;
+        }
+        .sijiliebiao>li{
+            display: flex;
+            margin: 10px;
+            justify-content: center;
+            list-style: none;
+        }
+        .yijiliebiao>li:hover>.erjihezi{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.sanjihezi{
+            display: block;
+        }
+        .yijiliebiao>li:hover>.sijihezi{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li>
+                <a href="#">娱乐</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">音乐</a></li>
+                        <li><a href="#">游戏</a></li>
+                        <li><a href="#">影视</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">购物</a>
+                <div class="sanjihezi">
+                    <ul class="sanjiliebiao">
+                        <li><a href="#">淘宝</a></li>
+                        <li><a href="#">京东</a></li>
+                        <li><a href="#">得物</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">美食</a>
+                <div class="sijihezi">
+                    <ul class="sijiliebiao">
+                        <li><a href="">火锅</a></li>
+                        <li><a href="">奶茶</a></li>
+                        <li><a href="">汉堡</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
